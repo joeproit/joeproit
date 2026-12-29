@@ -24,7 +24,7 @@ I write fiction and nonfiction about how institutions treat the people inside th
 |---|---|
 | [ACx method](https://github.com/joeproit/acx-method) | Checks that invalid input gets refused, and refused for the right reason |
 | [JWTPatterns](https://github.com/cyguin/JWTPatterns) | Adversarial test harness for JWT libraries |
-| [PSCMSPatterns](https://github.com/cyguin/PSCMSPatterns) | Adversarial test harness for CMS signed attributes |
+| [PSCryptoPatterns](https://github.com/cyguin/PSCryptoPatterns) | 27 cryptography and design patterns in PowerShell 7, with Pester tests |
 | [PSCertPatterns](https://github.com/cyguin/PSCertPatterns) | Production cryptographic patterns in PowerShell 7 |
 
 ## Toolbox
